@@ -23,7 +23,9 @@ inpath <- file.path(
 
 # counties to include, not case sensitive
 # TODO: read from inpath to view available counties
-counties <- c(
+counties <- c( 
+  "shiawassee",
+  "kalamazoo",
   "macomb",
   "oakland",
   "wayne"
@@ -42,7 +44,7 @@ exclude <- c(
 today <- format(Sys.Date(), "%Y%m%d")
 dest_folder_name <- paste(
   today
-  # , "test"
+  , "Dec2_add_Shiawassee"
 )
 
 # empty temporary output folder after stack run?
