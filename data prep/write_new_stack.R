@@ -28,7 +28,10 @@ counties <- c(
   "kalamazoo",
   "macomb",
   "oakland",
-  "wayne"
+  "wayne",
+  "kalamazoo",
+  "shiawassee",
+  "lapeer"
 )
 
 # patterns to keep, not case sensitive
